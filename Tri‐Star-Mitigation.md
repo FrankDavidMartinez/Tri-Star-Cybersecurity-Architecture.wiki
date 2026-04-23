@@ -33,6 +33,43 @@ The combination of **Cloudflare** and **Aruba** provides a dual-layer shield. Wh
 **CrowdStrike Falcon** secures every district **laptop** and server. It prevents **Worms** and **Viruses** from spreading laterally. This is critical for mobile devices that move between the district network and home environments.
 
 ---
+<div align="center">
+  <h1>Strategic Risk Governance & ROSI Framework</h1>
+  <p><em>A Transition to Identity-Based Security Architecture</em></p>
+</div>
+
+<hr>
+
+<div align="justify">
+  As our organization matures toward a <strong>Zero Trust, identity-centric architecture</strong>, this matrix serves as the primary driver for <strong>ROSI (Return on Security Investment)</strong>. By shifting the paradigm from technical implementation to <strong>Strategic Risk Mitigation</strong>, we categorize every security control as a <strong>Prevented Loss Event</strong>. The focus remains on safeguarding the district’s operational continuity and fiscal health against an evolving threat landscape.
+</div>
+
+<br>
+
+<div align="center">
+  <h3>Tri-Star Mitigation & Financial Impact Matrix</h3>
+</div>
+
+| Loss Event Target | Threat Neutralized | Tri-Star Component | Financial/Operational Impact |
+| :--- | :--- | :--- | :--- |
+| **District General Fund** | Business Email Compromise (BEC) | **YubiKey + Cloudflare** | Prevents fraudulent wire transfers and payroll redirection. |
+| **Student Data Privacy** | SQL Injection / Data Breach | **Cloudflare WAF** | Eliminates potential civil litigation and regulatory fines from PII exposure. |
+| **Classroom Continuity** | Ransomware / Worms | **CrowdStrike Falcon** | Prevents system-wide lockdowns and the multi-week cost of manual re-imaging. |
+| **Safety Infrastructure** | IoT / Smart TV Hijacking | **Aruba Segmentation** | Ensures physical safety devices (GPS/Video) remain isolated and operational. |
+
+<br>
+
+| <div align="center"><h3>The Cost of Inaction (COI)</h3></div> |
+| :--- |
+| <div align="justify">The financial and reputational impact of a single <strong>Ransomware event</strong> or a <strong>Major Data Breach</strong> carries costs that exponentially outweigh the total investment of the Tri-Star Plan. This strategy ensures fiscal responsibility by protecting the District against "Black Swan" events that could deplete emergency reserves, compromise student safety, or damage the public trust in Midland ISD’s governance.</div> |
+
+
+
+<div align="center">
+  <h3>Strategic Governance References</h3>
+  <p><strong>NIST CSF 2.0</strong> | <strong>COBIT 2019</strong> | <strong>SROI (Social Return on Investment)</strong></p>
+</div>
+---
 
 <div align="center">
   <h3>Reference Documentation & Frameworks</h3>
