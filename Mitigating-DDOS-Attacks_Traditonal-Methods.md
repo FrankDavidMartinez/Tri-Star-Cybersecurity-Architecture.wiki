@@ -50,7 +50,7 @@ To protect organizational assets and maintain resilience, the following mitigati
 
 The **Tri-Star Plan** blocks DDoS attacks by shifting the defensive strategy from traditional reactive hardware to a modern, identity-centric **Zero Trust framework** By integrating the capabilities of Cloudflare, CrowdStrike, Aruba, and Yubikey, the plan creates an architecture where "machine-speed" defense and autonomous resilience are prioritized over manual intervention.
 
-![Zero Trust Security Concepts](image_783ef2.jpg)
+![Zero Trust Security Concepts](https://github.com/FrankDavidMartinez/Tri-Star-Cybersecurity-Architecture/blob/main/Zero%20Trust%20Security_Shutterstock.jpg)
 
 <div style="border: 1px solid #30363d; border-radius: 6px; padding: 25px; margin: 20px auto; max-width: 80%; background-color: #0d1117; color: #c9d1d9; line-height: 1.6;">
 
