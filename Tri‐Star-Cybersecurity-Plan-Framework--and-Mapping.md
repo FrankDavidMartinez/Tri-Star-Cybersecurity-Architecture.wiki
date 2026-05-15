@@ -107,6 +107,47 @@ Core Alignment:
 NIST CSF: Primary focus on the Govern and Identify functions.
 Texas DIR: Aligns with the Texas Cybersecurity Framework (TCF) reporting requirements.
 
+# Tri-Star Plan (TSP) Strategic Architecture
+
+The **Tri-Star Plan (TSP)** is a strategic cybersecurity maturity roadmap utilized in public sector and enterprise environments—notably within Texas state agency compliance circles—to bridge the gap between technical controls and executive risk management [cite: Gemini Chat]. It categorizes security efforts into three distinct "stars" or tiers: **Hygiene**, **Resilience**, and **Optimization** [cite: Gemini Chat].
+
+---
+
+## 1. Cybersecurity Roadmap: Tri-Star Alignment
+
+### Executive Objective
+To achieve operational and strategic maturity levels transitioning from **Star 1** (Manual/Reactive) to **Star 3** (Automated/Strategic) by systematically mapping technical controls to risk management frameworks [cite: Gemini Chat].
+
+### Core Objectives by Tier
+*   **Star 1 (Hygiene)**: Establish a definitive asset baseline, eliminate high-risk credential and configuration vulnerabilities, and secure the identity perimeter through manual or basic programmatic controls [cite: Gemini Chat].
+*   **Star 2 (Resilience)**: Develop robust, continuous threat detection, minimize mean time to detect (MTTD) and mean time to respond (MTTR), and ensure complete technical and operational survivability during an active security incident [cite: Gemini Chat].
+*   **Star 3 (Optimization)**: Transition into autonomous resilience by deploying machine-learning and automated orchestration tools, integrating supply chain risk analysis, and quantifying Security Return on Investment (SROI) for board-level governance [cite: Gemini Chat].
+
+---
+
+## 2. Framework Mapping & Matrix Alignment
+
+The Tri-Star Plan does not operate in a vacuum; it acts as an operational wrapper that harmonizes multiple regulatory and industry-standard security frameworks simultaneously [cite: Gemini Chat]:
+
+| TSP Component | Description | Maturity Goal | Core Framework Alignment |
+| :--- | :--- | :--- | :--- |
+| **Star 1: Hygiene** | Focuses on foundational "table stakes" security. Addressing known vulnerabilities, managing identities, and securing the perimeter [cite: Gemini Chat]. | **Foundational** [cite: Gemini Chat] | • **NIST CSF 2.0**: Identify (ID), Protect (PR)<br>• **CIS Controls v8**: IG1 (Controls 1-6)<br>• **CISA CPG**: Account & Vulnerability Mgmt [cite: Gemini Chat] |
+| **Star 2: Resilience** | Focuses on the ability to operate under duress. Includes advanced monitoring, incident response, and data redundancy [cite: Gemini Chat]. | **Operational** [cite: Gemini Chat] | • **NIST CSF 2.0**: Detect (DE), Respond (RS), Recover (RC)<br>• **CIS Controls v8**: IG2 (Controls 7-16)<br>• **CISA CPG**: Incident Response, Backup & Recovery [cite: Gemini Chat] |
+| **Star 3: Optimization** | Focuses on automation, governance, and business alignment. Security is a continuous, self-improving loop [cite: Gemini Chat]. | **Strategic** [cite: Gemini Chat] | • **NIST CSF 2.0**: Govern (GV)<br>• **CIS Controls v8**: IG3 (Controls 17-18)<br>• **COBIT 2019**: Performance Evaluation & Management [cite: Gemini Chat] |
+
+---
+
+## 3. Comprehensive Core Alignments
+
+*   **NIST CSF 2.0 (Full-Spectrum Lifecycle Alignment)**: Aligns with the full lifecycle—focusing on **Identify** and **Protect** in Star 1; **Detect**, **Respond**, and **Recover** in Star 2; and **Govern** as the overarching mandate driving Star 3 [cite: Gemini Chat].
+*   **CIS Controls v8 (Prioritized Execution)**: Integrates a prioritized implementation structure using Implementation Group 1 (IG1) for Star 1, IG2 for Star 2, and IG3 for Star 3 engineering [cite: Gemini Chat].
+*   **CISA Cross-Sector Goals (CPGs)**: Provides the operational checklist for Star 1 hygiene, ensuring essential security benchmarks are validated against federal performance standards [cite: Gemini Chat].
+*   **Texas DIR / TCF (State Compliance Reporting)**: Aligns directly with the **Texas Cybersecurity Framework (TCF)** reporting requirements (Texas Government Code 2054), translating technical maturity milestones into compliance-ready metrics for biannual state reporting [cite: Gemini Chat].
+*   **COBIT 2019 & SROI Governance**: Serves as the strategic governance structure for Star 3 Optimization, translating technical cyber resilience into actionable business and financial metrics (Security Return on Investment) for executive leadership and boards [cite: Gemini Chat].
+
+***
+*Wiki Category: Governance, Risk, and Compliance (GRC) • Document Ref: TSP-01*
+
 This framework maps specific operational capabilities directly to major industry compliance standards, including **NIST CSF 2.0, CIS Critical Security Controls (v8), CISA Cross-Sector Goals, COBIT 2019,** and the **Texas Cybersecurity Framework (TCF)**.
 
 ---
