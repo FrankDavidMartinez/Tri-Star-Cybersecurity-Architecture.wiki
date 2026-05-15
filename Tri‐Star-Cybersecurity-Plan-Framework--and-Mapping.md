@@ -1,5 +1,5 @@
 ### Cybersecurity Roadmap: Tri-Star Alignment
-- **Objective**: Transition from Star 1 (Manual/Reactive) to Star 3 (Automated/Strategic).
+- **Objective**: Maturity Levels Transitioning from **Star 1** (Manual/Reactive) to** Star 3 **(Automated/Strategic), _see description below._
 - **Core Alignment**: 
   - NIST CSF: Primary focus on the **Govern** and **Identify** functions.
   - Texas DIR: Aligns with the **Texas Cybersecurity Framework (TCF)** reporting requirements.
@@ -36,9 +36,17 @@ V2 update
 
 # Tri-Star Plan (TSP) Cybersecurity Maturity Roadmap
 
-The **Tri-Star Plan (TSP)** is a strategic cybersecurity maturity roadmap utilized in public sector and enterprise environments—notably within Texas state agency compliance circles—to bridge the gap between technical controls and executive risk management [cite: Gemini Chat]. It categorizes security efforts into three distinct "stars" or tiers: **Hygiene**, **Resilience**, and **Optimization** [cite: Gemini Chat].
+### Cybersecurity Roadmap: Tri-Star Alignment
+- **Objective**: To Achieve Maturity Levels Transitioning from **Star 1** (Manual/Reactive) to** Star 3 **(Automated/Strategic), _see description below._
+- **Core Alignment**: 
+  - NIST CSF: Primary focus on the **Govern** and **Identify** functions.
+  - Texas DIR: Aligns with the **Texas Cybersecurity Framework (TCF)** reporting requirements.
 
-This framework maps specific operational capabilities directly to major industry compliance standards, including **NIST CSF 2.0, CIS Critical Security Controls (v8), CISA Cross-Sector Goals, COBIT 2019,** and the **Texas Cybersecurity Framework (TCF)** [cite: Gemini Chat].
+The **Tri-Star Plan (TSP)** is a strategic cybersecurity maturity roadmap utilized in public sector and enterprise environments—notably within Texas state agency compliance circles—to bridge the gap between technical controls and executive risk management. It categorizes security efforts into three distinct "stars" or tiers: **Hygiene**, **Resilience**, and **Optimization**.
+
+This framework maps specific operational capabilities directly to major industry compliance standards, including **NIST CSF 2.0, CIS Critical Security Controls (v8), CISA Cross-Sector Goals, COBIT 2019,** and the **Texas Cybersecurity Framework (TCF)**
+
+Below is the mapping of the Tri-Star Plan components to major industry frameworks including NIST CSF 2.0, CIS Critical Security Controls (v8), CISA Cross-Sector Goals, COBIT 2019, and the Texas Cybersecurity Framework (TCF)
 
 ---
 
@@ -46,9 +54,9 @@ This framework maps specific operational capabilities directly to major industry
 
 | Component | Description | Maturity Goal |
 | :--- | :--- | :--- |
-| **Star 1: Hygiene** | Focuses on foundational "table stakes" security. Addressing known vulnerabilities, managing identities, and securing the perimeter [cite: Gemini Chat]. | **Foundational** [cite: Gemini Chat] |
-| **Star 2: Resilience** | Focuses on the ability to operate under duress. Includes advanced monitoring, incident response, and data redundancy [cite: Gemini Chat]. | **Operational** [cite: Gemini Chat] |
-| **Star 3: Optimization** | Focuses on automation, governance, and business alignment. Security is a continuous, self-improving loop [cite: Gemini Chat]. | **Strategic** [cite: Gemini Chat] |
+| **Star 1: Hygiene** | Focuses on foundational "table stakes" security. Addressing known vulnerabilities, managing identities, and securing the perimeter. | **Foundational** |
+| **Star 2: Resilience** | Focuses on the ability to operate under duress. Includes advanced monitoring, incident response, and data redundancy. | **Operational** |
+| **Star 3: Optimization** | Focuses on automation, governance, and business alignment. Security is a continuous, self-improving loop. | **Strategic**|
 
 ---
 
