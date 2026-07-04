@@ -1,6 +1,6 @@
 # Cybersecurity Automation Roadmap
 
-This document outlines the strategic process for implementing secure, scalable automation across the Midland Independent School District (MISD) environment, ensuring alignment with TCF requirements and the Tri-Star Plan.
+This document outlines the strategic process for implementing secure, scalable automation across the Midland Independent School District (MISD) environment, ensuring alignment with TCF requirements and the Tri-Star Plan. It is the path of least resistance. It integrates directly with your existing infrastructure (Intune, GPO, Active Directory), requires zero extra setup on your 100+ devices, and is the "gold standard" for the Texas state-level compliance auditing you will eventually undergo.
 
 # The Texas Cybersecurity Framework (TCF)
 
