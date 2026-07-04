@@ -2,6 +2,30 @@
 
 This document outlines the strategic process for implementing secure, scalable automation across the Midland Independent School District (MISD) environment, ensuring alignment with TCF requirements and the Tri-Star Plan.
 
+# The Texas Cybersecurity Framework (TCF)
+
+The **Texas Cybersecurity Framework (TCF)** is a structured set of standards and control objectives developed by the **Texas Department of Information Resources (DIR)** to help public sector entities (state agencies, public universities, and some local governments) strengthen their security posture.
+
+## What the TCF Describes
+The TCF is a state-specific adaptation of the **NIST Cybersecurity Framework (CSF)**. It is organized into five core functional areas that define how an organization identifies, protects against, detects, responds to, and recovers from cyber threats:
+
+*   **Identify:** Understanding assets, governance, and business environment.
+*   **Protect:** Safeguarding systems through access controls, data security, and awareness training.
+*   **Detect:** Implementing continuous monitoring and event correlation to identify anomalies.
+*   **Respond:** Planning for and executing incident response, communication, and forensics.
+*   **Recover:** Planning for resilience and continuous improvement post-incident.
+
+It typically encompasses 40 to 42 security control objectives that organizations use to conduct annual self-assessments. By measuring their maturity level (on a scale of 0 to 5), organizations can identify gaps and prioritize resource allocation to mitigate their highest risks.
+
+## Where to Find It
+While the DIR manages the TCF, it is often disseminated through state-authorized portals and resources rather than a single static public URL.
+
+*   **Primary Resource:** You can find TCF tools and self-assessment resources via the [Texas Gateway - Cybersecurity Tools and Resources](https://texasgateway.org/resource/cybersecurity-tools-and-resources).
+*   **Texas School Safety Center:** If you are operating within a K-12 environment, the [Texas School Safety Center](https://txssc.txstate.edu/tools/cybersecurity-toolkit/3-additional-resources) also hosts TCF-aligned toolkits designed specifically for educational districts.
+
+## DIR Tech4TX Training
+[This video](https://www.youtube.com/watch?v=IDapEcuv3-8) provides information on how the Texas Department of Information Resources manages solicitation and response processes, which is relevant as the DIR also manages the administrative systems and compliance portals where TCF maturity reports are submitted.
+
 ## Phase 1: Infrastructure Governance
 Before executing any automation, the environment must be configured to ensure auditability and security.
 
