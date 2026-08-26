@@ -1,4 +1,6 @@
 ### Cybersecurity Roadmap: Tri-Star Alignment
+- **Disclosure**: The Tri-Star Cybersecurity Architecture is designed as a baseline following frameworks and may be customized to meet 
+    organizational structures.
 - **Objective**: Maturity Levels Transitioning from **Star 1** (Manual/Reactive) to** Star 3 **(Automated/Strategic), _see description below._
 - **Core Alignment**: 
   - NIST CSF: Primary focus on the **Govern** and **Identify** functions.
