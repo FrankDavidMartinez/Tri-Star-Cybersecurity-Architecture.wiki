@@ -6,6 +6,20 @@
   - NIST CSF: Primary focus on the **Govern** and **Identify** functions.
   - Texas DIR: Aligns with the **Texas Cybersecurity Framework (TCF)** reporting requirements.
 
+The Tri-Star Plan operates primarily as an advanced (Gold Stardard - compliance to the identifed frameworks, defense-in-depth Cybersecurity framework, but it directly serves the larger Information Security mission by reinforcing every pillar of data protection. It is a unified cybersecurity architecture, just by simply having one or mroe of each core component does not ensure protection of data within the core pillars as describe below:
+
+Hardware Identity (YubiKey): Provides phishing-resistant, multi-factor authentication. In InfoSec terms, this guarantees identity assurance and preserves data Confidentiality at the point of access.
+
+Edge & Transit Security (Cloudflare Zero Trust): Enforces strict identity verification and encrypted transit, ensuring data traveling across external networks remains secure from interception.
+
+Endpoint Protection (CrowdStrike Falcon): Delivers kernel-level telemetry and real-time response to prevent tampering or unauthorized access on host devices, safeguarding system and data Integrity.
+
+Internal Network Segmentation (Aruba): Prevents unauthorized lateral movement within physical local networks, isolating potential breach radius and ensuring core operational Availability.
+
+Automated Governance & Orchestration (Python/PowerShell): Automates GRC compliance checking, threat intelligence ingestion, and configuration management. This translates technical control data into actionable governance for the broader InfoSec policy framework.
+
+While the technical controls of the Tri-Star Plan reside in the cybersecurity domain, its multi-vendor integration directly achieves the fundamental mandates of Information Security: mitigating risk, ensuring regulatory compliance, and protecting organizational data assets end-to-end.
+
 # Tri-Star Plan (TSP) Cybersecurity Maturity Roadmap
 
 The **Tri-Star Plan (TSP)** is a strategic cybersecurity maturity roadmap utilized in public sector and enterprise environments—notably within Texas state agency compliance circles—to bridge the gap between technical controls and executive risk management. It categorizes security efforts into three distinct "stars" or tiers: **Hygiene**, **Resilience**, and **Optimization**.
