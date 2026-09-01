@@ -6,9 +6,11 @@
   - NIST CSF: Primary focus on the **Govern** and **Identify** functions.
   - Texas DIR: Aligns with the **Texas Cybersecurity Framework (TCF)** reporting requirements.
 
-The Tri-Star Plan operates primarily as an advanced (Gold Stardard - compliance to the identifed frameworks, defense-in-depth Cybersecurity framework, but it directly serves the larger Information Security mission by reinforcing every pillar of data protection. It is a unified cybersecurity architecture, just by simply having one or mroe of each core component does not ensure protection of data within the core pillars as describe below:
+The Tri-Star Plan is an Identity Centric security architecture built around NIST SP 800-207...While traditional security architectures rely heavily on perimeter firewalls and VPN entryways—creating single points of failure when software zero-days emerge or credentials leak—the Tri-Star Plan enforces Cloud Application Cloaking, Hardware-Bound Identity (FIDO2/WebAuthn platform authenticators), Continuous Endpoint Telemetry, and Dynamic On-Premises Micro-segmentation
 
-Hardware Identity (YubiKey): Provides phishing-resistant, multi-factor authentication. In InfoSec terms, this guarantees identity assurance and preserves data Confidentiality at the point of access.
+operates primarily as an advanced (Gold Stardard - compliance to the identifed frameworks), defense-in-depth Cybersecurity framework, but it directly serves the larger Information Security mission by reinforcing every pillar of data protection. It is a unified cybersecurity architecture. Just by simply having one or more of each core component does not ensure protection of data within the core pillars as describe below:
+
+FIDO2/WebAuthn platform authenticatoin: Provides phishing-resistant, multi-factor authentication. In InfoSec terms, this guarantees identity assurance and preserves data Confidentiality at the point of access.
 
 Edge & Transit Security (Cloudflare Zero Trust): Enforces strict identity verification and encrypted transit, ensuring data traveling across external networks remains secure from interception.
 
