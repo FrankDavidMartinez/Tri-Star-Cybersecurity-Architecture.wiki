@@ -1,14 +1,37 @@
 ### Cybersecurity Roadmap: Tri-Star Alignment
-- **Disclosure**: The Tri-Star Cybersecurity Architecture is designed as a baseline following frameworks and may be customized to meet 
-    organizational structures.
+- **Disclosure** The Tri-Star Plan is an AI-driven Cybersecurity Architecture [Cybersecurity Framework Profile for Artificial Intelligence ](https://csrc.nist.gov/pubs/ir/8596/iprd "NIST IR 8596: Guidelines for managing cybersecurity risk related to AI systems and enhancing capabilities through NIST CSF 2.0 alignment") roadmap designed as a baseline following NIST SP 800-207, NIST CSF 2.0, and the CISA Zero Trust Maturity Model which is built directly on the foundational concepts defined in NIST SP 800-207 (Zero Trust Architecture). It may be customized to meet specific organizational structures and regulatory requirements.
+
 - **Objective**: Maturity Levels Transitioning from **Star 1** (Manual/Reactive) to** Star 3 **(Automated/Strategic), _see description below._
 - **Core Alignment**: 
   - NIST CSF: Primary focus on the **Govern** and **Identify** functions.
   - Texas DIR: Aligns with the **Texas Cybersecurity Framework (TCF)** reporting requirements.
+  - NIST SP 800-207: The foundational federal standard for Zero Trust Architecture (ZTA).
 
-The Tri-Star Plan is an Identity Centric security architecture built around NIST SP 800-207...While traditional security architectures rely heavily on perimeter firewalls and VPN entryways—creating single points of failure when software zero-days emerge or credentials leak—the Tri-Star Plan enforces Cloud Application Cloaking, Hardware-Bound Identity (FIDO2/WebAuthn platform authenticators), Continuous Endpoint Telemetry, and Dynamic On-Premises Micro-segmentation
+NIST CSF 2.0: The overarching cybersecurity framework for governance, identification, protection, detection, response, and recovery.
 
-operates primarily as an advanced (Gold Stardard - compliance to the identifed frameworks), defense-in-depth Cybersecurity framework, but it directly serves the larger Information Security mission by reinforcing every pillar of data protection. It is a unified cybersecurity architecture. Just by simply having one or more of each core component does not ensure protection of data within the core pillars as describe below:
+CISA Zero Trust Maturity Model: The tactical guideline for advancing operational capabilities across pillars.
+
+State or Industry Regulations: Relevant compliance mandates such as the Texas Cybersecurity Framework or Texas Senate Bill 820, depending on the organizational jurisdiction.
+
+The Tri-Star Plan is an Identity Centric security architecture built around NIST SP 800-207 ZTA and other core frameworks. Tri-Star Plan can be described as a comprehensive, implementation-ready enterprise Zero Trust architecture that operationalizes the theoretical guidelines of NIST SP 800-207 into a concrete multi-vendor solution.
+
+While traditional security architectures rely heavily on perimeter firewalls and VPN entryways—creating single points of failure when software zero-days emerge or credentials leak—the Tri-Star Plan enforces Cloud Application Cloaking, Hardware-Bound Identity (FIDO2/WebAuthn platform authenticators), Continuous Endpoint Telemetry, and Dynamic On-Premises Micro-segmentation
+
+Tri-Star Plan can be described as a comprehensive, implementation-ready enterprise Zero Trust architecture that operationalizes the theoretical guidelines of NIST SP 800-207 into a concrete multi-vendor solution.
+
+operates primarily as an advanced (Gold Stardard - compliance to the identifed frameworks), defense-in-depth Cybersecurity framework, but it directly serves the larger Information Security mission by reinforcing every pillar of data protection. It is a unified cybersecurity architecture. 
+
+Zero Trust is an architectural state of continuous verification rather than a collection of isolated software licenses. Purchasing individual tools does not automatically secure an enterprise, because standalone products create silos rather than true protection.
+
+The Tri-Star Plan addresses this by moving away from fragmented tool ownership and structuring security around three core operational pillars:
+
+The Endpoint & Telemetry Pillar: Continuously monitors, detects, and validates device health and behavioral posture in real-time, ensuring compromised hardware cannot interact with corporate assets.
+
+The Edge & Access Pillar: Decouples application access from the traditional physical network perimeter, enforcing identity-driven Zero Trust Network Access (ZTNA) at the cloud edge.
+
+The Infrastructure & Segmentation Pillar: Enforces local network trust, device-to-switch policies, and dynamic micro-segmentation to control lateral movement within the physical environment.
+
+True data protection is achieved only when these pillars operate as an interdependent, integrated ecosystem—where identity, endpoint health, edge access, and network segmentation continuously validate one another rather than functioning as disconnected checkboxes.:
 
 FIDO2/WebAuthn platform authenticatoin: Provides phishing-resistant, multi-factor authentication. In InfoSec terms, this guarantees identity assurance and preserves data Confidentiality at the point of access.
 
