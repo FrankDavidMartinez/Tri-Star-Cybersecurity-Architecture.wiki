@@ -1,6 +1,8 @@
 ### Cybersecurity Roadmap: Tri-Star Alignment
 - **Disclosure** The Tri-Star Plan is an AI-driven Cybersecurity Architecture [Cybersecurity Framework Profile for Artificial Intelligence ](https://csrc.nist.gov/pubs/ir/8596/iprd "NIST IR 8596: Guidelines for managing cybersecurity risk related to AI systems and enhancing capabilities through NIST CSF 2.0 alignment") roadmap designed as a baseline following NIST SP 800-207, NIST CSF 2.0, and the CISA Zero Trust Maturity Model which is built directly on the foundational concepts defined in NIST SP 800-207 (Zero Trust Architecture). It may be customized to meet specific organizational structures and regulatory requirements.
 
+The Tri-Star Plan functions as an architectural blueprint designed around NIST SP 800-207 Zero Trust Architecture, utilizing its Logical Components Architecture—specifically the Policy Engine, Policy Administrator, and Policy Enforcement Point—to govern policy execution.
+
 - **Objective**: Maturity Levels Transitioning from **Star 1** (Manual/Reactive) to** Star 3 **(Automated/Strategic), _see description below._
 - **Core Alignment**: 
   - NIST CSF: Primary focus on the **Govern** and **Identify** functions.
