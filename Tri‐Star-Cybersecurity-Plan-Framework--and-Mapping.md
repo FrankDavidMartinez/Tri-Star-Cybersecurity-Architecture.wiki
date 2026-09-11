@@ -1,9 +1,17 @@
 ### Cybersecurity Roadmap: Tri-Star Alignment
-- **Disclosure** The Tri-Star Plan is an AI-driven Cybersecurity Architecture [Cybersecurity Framework Profile for Artificial Intelligence ](https://csrc.nist.gov/pubs/ir/8596/iprd "NIST IR 8596: Guidelines for managing cybersecurity risk related to AI systems and enhancing capabilities through NIST CSF 2.0 alignment") roadmap designed as a baseline following NIST SP 800-207, NIST CSF 2.0, and the CISA Zero Trust Maturity Model which is built directly on the foundational concepts defined in NIST SP 800-207 (Zero Trust Architecture). It may be customized to meet specific organizational structures and regulatory requirements.
+- **Disclosure** The Tri-Star Plan is an AI-driven Cybersecurity Architecture [Cybersecurity Framework Profile for Artificial Intelligence ](https://csrc.nist.gov/pubs/ir/8596/iprd "NIST IR 8596: Guidelines for managing cybersecurity risk related to AI systems and enhancing capabilities through NIST CSF 2.0 alignment") roadmap designed as a baseline following NIST SP 800-207, NIST CSF 2.0, and the CISA Zero Trust Maturity Model which is built directly on the foundational concepts defined in NIST SP 800-207 (Zero Trust Architecture). It may be customized to meet specific organizational structures and regulatory requirements. Possessing individual security components does not automatically equate to a gold-standard posture; technology alone is inert. True institutional maturity is achieved through the vendor-agnostic orchestration, telemetry harmonization, automated enforcement, and deep inter-component integration defined by the Tri-Star Plan—unifying disparate technical assets into a cohesive, self-sustaining governance architecture that drives continuous risk stewardship, operational resilience, and verifiable compliance.
 
 The Tri-Star Plan functions as an architectural blueprint designed around NIST SP 800-207 Zero Trust Architecture, utilizing its Logical Components Architecture—specifically the Policy Engine, Policy Administrator, and Policy Enforcement Point—to govern policy execution.
 
 - **Objective**: 
+
+* **Operational Resiliency:** Maintain robust business continuity and safeguard public trust by implementing automated security safeguards and continuous uptime resiliency, mitigating enterprise risk to ensure critical operations remain shielded against unexpected disruptions or human limitations.
+
+* **Fiscal Responsibility & Value Creation:** Maximize ROSI and SROI by leveraging existing vendor ecosystems (Cloudflare, CrowdStrike, Aruba) to eliminate redundant point-solution licensing, compress CapEx, and secure favorable insurance underwriting tiers.
+
+* **Framework Integration and Supply Chain Management:** Align security governance seamlessly with federal and state mandates (NIST SP 800-207, NIST CSF 2.0, Texas SB 820), establishing rigorous end-to-end visibility and third-party risk controls.
+
+* **Maturity Progression (CMMI & ZTMM Advancement):** Continuously elevate the organization's Zero Trust Maturity Model (ZTMM) standing and CMMI process capability levels through automated telemetry, standardized policy enforcement, and repeatable governance workflows.
 
 # Tri-Star Cybersecurity Plan (TSP)
 
