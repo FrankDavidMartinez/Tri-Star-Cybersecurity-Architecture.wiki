@@ -145,7 +145,8 @@
   <table border="1" cellpadding="10" cellspacing="0">
     <thead>
       <tr>
-        <th>TSP Maturity Tier</th>
+        <th>This goes in Section 5</th>
+         <th>TSP Maturity Tier</th>
         <th>CMMI / DOE C2M2 (CISA-Aligned)</th>
         <th>CIS Controls (v8)</th>
         <th>CISA ZTMM</th>
