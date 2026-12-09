@@ -140,3 +140,68 @@
   </footer>
 
 </div>
+
+<div>
+  <table border="1" cellpadding="10" cellspacing="0">
+    <thead>
+      <tr>
+        <th>TSP Maturity Tier</th>
+        <th>CMMI / DOE C2M2 (CISA-Aligned)</th>
+        <th>CIS Controls (v8)</th>
+        <th>CISA ZTMM</th>
+        <th>Texas DIR<br>Texas Cybersecurity Framework</th>
+        <th>Executive Business &amp; Financial Impact</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Tier 0: Incomplete</strong></td>
+        <td>CMMI Level 0 (Incomplete) / C2M2 MIL0</td>
+        <td>Pre-IG1 (Unstructured)</td>
+        <td>Pre-Traditional / Ad-Hoc</td>
+        <td>TCF Level 0: Non-Existent / Ad-Hoc</td>
+        <td>Unquantified ALE; inconsistent or missing controls; high exposure to opportunistic and ransomware threats; potential audit or statutory non-compliance.</td>
+      </tr>
+      <tr>
+        <td><strong>Tier 1: Initial</strong></td>
+        <td>CMMI Level 1 (Initial) / C2M2 MIL1</td>
+        <td>CIS IG1 (Baseline)</td>
+        <td>Traditional</td>
+        <td>TCF Level 1: Asset Inventory &amp; Hygiene</td>
+        <td>Elevated baseline ALE; unpredictable, reactive triage reliant on manual effort; vulnerable to low-complexity threats; baseline insurance rates.</td>
+      </tr>
+      <tr>
+        <td><strong>Tier 2: Managed</strong></td>
+        <td>CMMI Level 2 (Managed) / C2M2 MIL2</td>
+        <td>CIS IG1 / IG2</td>
+        <td>Initial</td>
+        <td>TCF Level 2: Access Control &amp; Backups</td>
+        <td>10%–15% estimated insurance discount; documented plans, scheduled patching, and repeatable operational baselines lower SLE.</td>
+      </tr>
+      <tr>
+        <td><strong>Tier 3: Defined</strong></td>
+        <td>CMMI Level 3 (Defined) / C2M2 MIL2–3</td>
+        <td>CIS IG2</td>
+        <td>Advanced</td>
+        <td>TCF Level 3: Incident &amp; Statutory Governance</td>
+        <td>15%–25% estimated insurance discount; proactive organization-wide standards; full Texas SB 820 (TEC § 11.175) &amp; HB 3834/1118 compliance.</td>
+      </tr>
+      <tr>
+        <td><strong>Tier 4: Quantitatively Managed</strong></td>
+        <td>CMMI Level 4 (Quantitatively Managed) / C2M2 MIL3</td>
+        <td>CIS IG2 / IG3</td>
+        <td>Advanced / Optimal</td>
+        <td>TCF Level 4: Quantitative Risk &amp; Metrics</td>
+        <td>25%–35% estimated insurance discount; statistical ALE/SLE/ROSI governance and telemetry-driven predictability aligned with stakeholder KPIs.</td>
+      </tr>
+      <tr>
+        <td><strong>Tier 5: Optimizing</strong></td>
+        <td>CMMI Level 5 (Optimizing) / C2M2 MIL3+</td>
+        <td>CIS IG3 (Advanced)</td>
+        <td>Optimal</td>
+        <td>TCF Level 5: Continuous ERM &amp; Innovation</td>
+        <td><strong>Maximum efficiency (illustrative):</strong> Up to 40%+ insurance savings, 50%–65% lower breach costs, up to 60% automated SOAR triage.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
